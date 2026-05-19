@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OOP\\lab5\\cau3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28E691CA-3924-43AD-8347-AB1C4EA27A64}|cau3\\cau3.vcxproj|D:\\OOP\\lab5\\cau3\\cau3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{28E691CA-3924-43AD-8347-AB1C4EA27A64}|cau3\\cau3.vcxproj|solutionrelative:cau3\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28E691CA-3924-43AD-8347-AB1C4EA27A64}|cau3\\cau3.vcxproj|D:\\OOP\\lab5\\cau3\\cau3\\SinhVien.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{28E691CA-3924-43AD-8347-AB1C4EA27A64}|cau3\\cau3.vcxproj|solutionrelative:cau3\\SinhVien.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28E691CA-3924-43AD-8347-AB1C4EA27A64}|cau3\\cau3.vcxproj|D:\\OOP\\lab5\\cau3\\cau3\\SinhVien.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{28E691CA-3924-43AD-8347-AB1C4EA27A64}|cau3\\cau3.vcxproj|solutionrelative:cau3\\SinhVien.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\OOP\\lab5\\cau3\\cau3\\main.cpp",
+              "RelativeDocumentMoniker": "cau3\\main.cpp",
+              "ToolTip": "D:\\OOP\\lab5\\cau3\\cau3\\main.cpp",
+              "RelativeToolTip": "cau3\\main.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T15:09:12.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SinhVien.cpp",
+              "DocumentMoniker": "D:\\OOP\\lab5\\cau3\\cau3\\SinhVien.cpp",
+              "RelativeDocumentMoniker": "cau3\\SinhVien.cpp",
+              "ToolTip": "D:\\OOP\\lab5\\cau3\\cau3\\SinhVien.cpp",
+              "RelativeToolTip": "cau3\\SinhVien.cpp",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAQwLIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T15:09:03.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SinhVien.h",
+              "DocumentMoniker": "D:\\OOP\\lab5\\cau3\\cau3\\SinhVien.h",
+              "RelativeDocumentMoniker": "cau3\\SinhVien.h",
+              "ToolTip": "D:\\OOP\\lab5\\cau3\\cau3\\SinhVien.h",
+              "RelativeToolTip": "cau3\\SinhVien.h",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwEAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T15:08:51.395Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
